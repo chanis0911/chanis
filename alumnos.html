@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Canciones</title>
+</head>
+<body class="bg-light text-center p-5">
+
+    <h1 class="mb-4 ">Servidor de ALUMNOS</h1>
+    <form method="POST">
+        <select name="artistas">
+            <option value="M">Miguel</option>
+            <option value="K">Xeany</option>
+            <option value="P">Miranda</option>
+            <option value="ML">Emily</option>
+            <option value="JJ">Axel</option>
+            <option value="B">Alexander</option>
+            <option value="E">Zaid</option>
+            <option value="Q">Rafel</option>
+            <option value="EJM">Martin</option>
+            <option value="S">Brandon</option>
+        </select>
+        <button class="btn btn-primary">Enviar</button>
+    </form>
+
+{% if sal %}
+    <div class="card mt-4 mx-auto" style="width: 30%;">
+        <h5 class="card title"> {{ sal.nombre }}  </h5>
+        <p class="card-text">  {{ sal.desc }} </p>
+    </div>
+{% endif %}
+    
+</body>
+</html>
